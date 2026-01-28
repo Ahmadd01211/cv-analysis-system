@@ -1,0 +1,43 @@
+# FastAPI & Server
+fastapi>=0.128.0
+uvicorn[standard]>=0.40.0
+python-multipart>=0.0.21
+
+# Database
+sqlalchemy>=2.0.45
+asyncpg>=0.31.0
+psycopg[binary]>=3.3.2
+alembic>=1.18.1
+
+# Configuration
+python-dotenv>=1.2.1
+pydantic>=2.12.5
+pydantic-settings>=2.12.0
+email-validator>=2.3.0
+
+# Authentication & Security
+argon2-cffi>=25.1.0
+bcrypt>=5.0.0
+python-jose[cryptography]>=3.5.0
+google-auth>=2.47.0
+
+# File Handling
+aiofiles>=25.1.0
+python-docx>=1.2.0
+pdfminer.six>=20260107
+PyPDF2>=3.0.1
+
+# AI & NLP
+sentence-transformers>=5.2.0
+rapidfuzz>=3.14.3
+
+# Data Processing
+pandas>=2.3.3
+
+# External Services
+stripe>=14.2.0
+httpx>=0.28.1
+resend>=2.21.0
+
+# SSL/TLS
+certifi>=2026.1.4

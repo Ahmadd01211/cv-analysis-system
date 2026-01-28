@@ -1,0 +1,32 @@
+# Dependencies
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Environment files (contain secrets)
+.env
+backend/.env
+frontend/.env
+
+# Build outputs
+frontend/dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Uploads (user data)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Test files
+test_cvs/
